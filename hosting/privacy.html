@@ -14,35 +14,141 @@
       a { color: #8bd7ee; }
       .note { border-left: 3px solid #8bd7ee; padding: 12px 16px; background: #10263a; }
       footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #284154; }
+      [hidden] { display: none !important; }
     </style>
   </head>
   <body>
-    <main>
+    <main data-policy="es">
       <p><a href="/">← Volver a Tailfin</a></p>
       <h1>Privacidad</h1>
       <p>Última actualización: 21 de diciembre de 2026</p>
-      <p class="note">Este sitio aloja Tailfin, un proyecto de código abierto creado por Felix Yang. El alojamiento es independiente: no soy el autor ni el titular del proyecto. <a href="https://github.com/felixpy/tailfin">Código y autoría original en GitHub</a>.</p>
-
+      <p class="note">Este sitio aloja Tailfin, un proyecto de código abierto creado por Felix Yang. El alojamiento es independiente: no soy el autor ni el titular del proyecto. <a href="https://github.com/felixpy/tailfin">Proyecto original en GitHub</a>.</p>
       <h2>Qué hace este sitio</h2>
-      <p>Ofrece el juego Tailfin en el navegador. No hay cuentas, formularios de contacto, publicidad ni analítica propia. El sitio no pide nombre, correo electrónico ni otros datos para jugar.</p>
-
+      <p>Ofrece Tailfin para jugar en el navegador. No hay cuentas, formularios de contacto, publicidad ni analítica propia. El sitio no pide nombre ni correo electrónico para jugar.</p>
       <h2>Conexiones necesarias para jugar</h2>
-      <p>El navegador solicita imágenes, elevación y datos geográficos a proveedores externos para dibujar el mundo. Estas solicitudes incluyen las coordenadas de las zonas que se muestran, además de la dirección IP y los datos técnicos habituales de una conexión web. Tailfin puede consultar Photon y, como alternativa, Nominatim cuando se busca un lugar por nombre; evita escribir en esas búsquedas información privada. Las fuentes y sus condiciones se describen en la <a href="https://github.com/felixpy/tailfin/blob/main/docs/third-party.md">documentación original</a>.</p>
-      <p>Las fuentes de letra se cargan desde Google Fonts. Si eliges reproducir una emisora, el navegador se conecta al proveedor de esa emisora. Esas conexiones se producen solo cuando la función correspondiente se utiliza.</p>
-
+      <p>El navegador solicita imágenes, elevación y datos geográficos a servicios externos. Las solicitudes incluyen las coordenadas de las zonas mostradas, la dirección IP y datos técnicos habituales. Al buscar un lugar, Tailfin puede consultar Photon y, como alternativa, Nominatim. No escribas información privada en esas búsquedas.</p>
+      <p>Las fuentes de letra se cargan desde Google Fonts. Si reproduces una emisora, el navegador se conecta a su proveedor. <a href="https://github.com/felixpy/tailfin/blob/main/docs/third-party.md">Fuentes y condiciones de terceros</a>.</p>
       <h2>Datos guardados en tu dispositivo</h2>
-      <p>El juego guarda localmente en el navegador fotos, preferencias, lugares recientes y algunos datos de la partida. No los sube este alojamiento. La confirmación de lectura de esta política también se guarda solo en el almacenamiento local de este navegador y no se envía al servidor. Puedes revisar o borrar estos datos desde las opciones de almacenamiento del juego o desde la configuración del navegador.</p>
-
+      <p>Tailfin guarda en este navegador fotos, preferencias, lugares recientes y algunos datos de la partida. No los sube este alojamiento. La confirmación de lectura de esta política también se guarda solo en el almacenamiento local y no se envía al servidor.</p>
       <h2>Registros de conexión</h2>
-      <p>El servidor web de Tailfin no guarda registros de visitas ni de direcciones IP. Tailscale Funnel y el proveedor de conexión pueden procesar temporalmente metadatos técnicos, incluida la dirección IP, para transportar y proteger el tráfico; este alojamiento no controla sus plazos de conservación. Los servicios externos indicados arriba reciben sus propias solicitudes directamente desde tu navegador y aplican sus propias políticas.</p>
-
+      <p>El servidor web no guarda registros de visitas ni direcciones IP. Tailscale Funnel y el proveedor de conexión pueden procesar temporalmente metadatos técnicos, incluida la IP, para transportar y proteger el tráfico. Este alojamiento no controla cuánto tiempo los conservan. Los servicios externos reciben sus solicitudes directamente desde tu navegador y aplican sus propias políticas.</p>
       <h2>Cookies y almacenamiento</h2>
-      <p>Este alojamiento no instala cookies publicitarias ni de analítica. Tailfin utiliza almacenamiento local del navegador para las funciones descritas arriba; puedes gestionarlo desde la configuración del navegador o desde el menú de almacenamiento del juego.</p>
-
+      <p>Este alojamiento no instala cookies publicitarias ni de analítica. Tailfin usa almacenamiento local del navegador para las funciones descritas arriba; puedes gestionarlo desde la configuración del navegador o desde el menú de almacenamiento del juego.</p>
       <h2>Sobre este alojamiento</h2>
-      <p>El sitio está alojado por un particular mediante Tailscale Funnel. No se ofrece soporte oficial de Tailfin. Para cuestiones sobre el código del proyecto original, consulta su <a href="https://github.com/felixpy/tailfin">repositorio oficial</a>.</p>
-
+      <p>El sitio está alojado por Iraitz mediante Tailscale Funnel. No es una web oficial de Tailfin ni ofrece soporte del proyecto original.</p>
       <footer><a href="/">Volver al juego</a></footer>
     </main>
+
+    <main data-policy="en" hidden>
+      <p><a href="/">← Back to Tailfin</a></p>
+      <h1>Privacy</h1>
+      <p>Last updated: December 21, 2026</p>
+      <p class="note">This site hosts Tailfin, an open-source project created by Felix Yang. The hosting is independent; I am not the author or owner of the project. <a href="https://github.com/felixpy/tailfin">Original project on GitHub</a>.</p>
+      <h2>What this site does</h2>
+      <p>It lets you play Tailfin in a browser. There are no accounts, contact forms, ads, or first-party analytics. The site does not ask for your name or email to play.</p>
+      <h2>Connections needed to play</h2>
+      <p>Your browser requests imagery, elevation, and geographic data from external services. Requests include the coordinates of the areas shown, your IP address, and ordinary connection details. When you search for a place, Tailfin may query Photon and, as a fallback, Nominatim. Do not enter private information in those searches.</p>
+      <p>Fonts load from Google Fonts. If you play a radio station, your browser connects to that station's provider. <a href="https://github.com/felixpy/tailfin/blob/main/docs/third-party.md">Third-party sources and terms</a>.</p>
+      <h2>Data stored on your device</h2>
+      <p>Tailfin stores photos, preferences, recent places, and some game data in this browser. This host does not upload them. Your acknowledgement that you read this policy is also stored only in local browser storage and is not sent to the server.</p>
+      <h2>Connection logs</h2>
+      <p>The web server does not keep visit or IP logs. Tailscale Funnel and your connection provider may temporarily process technical metadata, including your IP, to route and protect traffic. This host does not control how long they keep it. External services receive their requests directly from your browser and follow their own policies.</p>
+      <h2>Cookies and storage</h2>
+      <p>This host does not set advertising or analytics cookies. Tailfin uses local browser storage for the features described above; you can manage it in your browser settings or in the game's storage menu.</p>
+      <h2>About this hosting</h2>
+      <p>The site is hosted by Iraitz using Tailscale Funnel. It is not an official Tailfin website and does not provide support for the original project.</p>
+      <footer><a href="/">Back to the game</a></footer>
+    </main>
+
+    <main data-policy="fr" hidden>
+      <p><a href="/">← Retour à Tailfin</a></p>
+      <h1>Confidentialité</h1>
+      <p>Dernière mise à jour : 21 décembre 2026</p>
+      <p class="note">Ce site héberge Tailfin, un projet open source créé par Felix Yang. Cet hébergement est indépendant ; je ne suis ni l’auteur ni le propriétaire du projet. <a href="https://github.com/felixpy/tailfin">Projet original sur GitHub</a>.</p>
+      <h2>Rôle de ce site</h2>
+      <p>Il permet de jouer à Tailfin dans un navigateur. Il n’y a ni compte, ni formulaire de contact, ni publicité, ni outil d’analyse propre. Le site ne demande pas votre nom ni votre adresse e-mail pour jouer.</p>
+      <h2>Connexions nécessaires au jeu</h2>
+      <p>Votre navigateur demande des images, des données d’altitude et des données géographiques à des services externes. Ces requêtes comprennent les coordonnées des zones affichées, votre adresse IP et les informations habituelles de connexion. Lors d’une recherche de lieu, Tailfin peut interroger Photon puis, en solution de repli, Nominatim. Ne saisissez pas d’informations privées dans ces recherches.</p>
+      <p>Les polices sont chargées depuis Google Fonts. Si vous écoutez une station, votre navigateur se connecte à son fournisseur. <a href="https://github.com/felixpy/tailfin/blob/main/docs/third-party.md">Sources et conditions des tiers</a>.</p>
+      <h2>Données conservées sur votre appareil</h2>
+      <p>Tailfin stocke dans ce navigateur des photos, préférences, lieux récents et certaines données de partie. Cet hébergement ne les envoie pas. La confirmation de lecture de cette politique est également conservée uniquement dans le stockage local du navigateur et n’est pas envoyée au serveur.</p>
+      <h2>Journaux de connexion</h2>
+      <p>Le serveur web ne conserve pas de journaux de visites ni d’adresses IP. Tailscale Funnel et votre fournisseur de connexion peuvent traiter temporairement des métadonnées techniques, dont l’adresse IP, pour acheminer et protéger le trafic. Cet hébergement ne contrôle pas leur durée de conservation. Les services externes reçoivent leurs requêtes directement depuis votre navigateur et appliquent leurs propres politiques.</p>
+      <h2>Cookies et stockage</h2>
+      <p>Cet hébergement n’installe pas de cookies publicitaires ni d’analyse. Tailfin utilise le stockage local du navigateur pour les fonctions décrites ci-dessus ; vous pouvez le gérer dans les réglages du navigateur ou dans le menu de stockage du jeu.</p>
+      <h2>À propos de cet hébergement</h2>
+      <p>Le site est hébergé par Iraitz avec Tailscale Funnel. Ce n’est pas un site officiel de Tailfin et il n’assure pas le support du projet original.</p>
+      <footer><a href="/">Retour au jeu</a></footer>
+    </main>
+
+    <main data-policy="de" hidden>
+      <p><a href="/">← Zurück zu Tailfin</a></p>
+      <h1>Datenschutz</h1>
+      <p>Zuletzt aktualisiert: 21. Dezember 2026</p>
+      <p class="note">Diese Website hostet Tailfin, ein Open-Source-Projekt von Felix Yang. Das Hosting ist unabhängig; ich bin weder Autor noch Eigentümer des Projekts. <a href="https://github.com/felixpy/tailfin">Originalprojekt auf GitHub</a>.</p>
+      <h2>Was diese Website macht</h2>
+      <p>Hier kannst du Tailfin im Browser spielen. Es gibt keine Konten, Kontaktformulare, Werbung oder eigene Analyse. Zum Spielen fragt die Website weder nach deinem Namen noch nach deiner E-Mail-Adresse.</p>
+      <h2>Verbindungen zum Spielen</h2>
+      <p>Dein Browser ruft Bilder, Höhendaten und geografische Daten bei externen Diensten ab. Die Anfragen enthalten Koordinaten der angezeigten Gebiete, deine IP-Adresse und übliche Verbindungsdaten. Bei der Suche nach einem Ort kann Tailfin Photon und als Ausweichlösung Nominatim abfragen. Gib dort keine privaten Informationen ein.</p>
+      <p>Schriftarten werden von Google Fonts geladen. Wenn du einen Radiosender abspielst, verbindet sich dein Browser mit dessen Anbieter. <a href="https://github.com/felixpy/tailfin/blob/main/docs/third-party.md">Quellen und Bedingungen Dritter</a>.</p>
+      <h2>Auf deinem Gerät gespeicherte Daten</h2>
+      <p>Tailfin speichert Fotos, Einstellungen, zuletzt besuchte Orte und einige Spieldaten in diesem Browser. Dieses Hosting lädt sie nicht hoch. Auch deine Bestätigung, die Datenschutzhinweise gelesen zu haben, bleibt nur im lokalen Browserspeicher und wird nicht an den Server gesendet.</p>
+      <h2>Verbindungsprotokolle</h2>
+      <p>Der Webserver speichert keine Besuchs- oder IP-Protokolle. Tailscale Funnel und dein Verbindungsanbieter können technische Metadaten einschließlich der IP vorübergehend verarbeiten, um den Datenverkehr weiterzuleiten und zu schützen. Dieses Hosting bestimmt nicht, wie lange sie gespeichert werden. Externe Dienste erhalten ihre Anfragen direkt von deinem Browser und wenden eigene Datenschutzregeln an.</p>
+      <h2>Cookies und Speicher</h2>
+      <p>Dieses Hosting setzt keine Werbe- oder Analyse-Cookies. Tailfin verwendet lokalen Browserspeicher für die oben genannten Funktionen. Du kannst ihn in den Browsereinstellungen oder im Speichermenü des Spiels verwalten.</p>
+      <h2>Über dieses Hosting</h2>
+      <p>Die Website wird von Iraitz über Tailscale Funnel gehostet. Sie ist keine offizielle Tailfin-Website und bietet keinen Support für das Originalprojekt.</p>
+      <footer><a href="/">Zurück zum Spiel</a></footer>
+    </main>
+
+    <main data-policy="pt" hidden>
+      <p><a href="/">← Voltar ao Tailfin</a></p>
+      <h1>Privacidade</h1>
+      <p>Última atualização: 21 de dezembro de 2026</p>
+      <p class="note">Este site hospeda o Tailfin, um projeto de código aberto criado por Felix Yang. A hospedagem é independente; não sou o autor nem o titular do projeto. <a href="https://github.com/felixpy/tailfin">Projeto original no GitHub</a>.</p>
+      <h2>O que este site faz</h2>
+      <p>Ele permite jogar Tailfin no navegador. Não há contas, formulários de contato, anúncios ou ferramentas próprias de análise. O site não pede seu nome nem e-mail para jogar.</p>
+      <h2>Conexões necessárias para jogar</h2>
+      <p>Seu navegador solicita imagens, dados de elevação e dados geográficos a serviços externos. As solicitações incluem as coordenadas das áreas exibidas, seu endereço IP e dados comuns da conexão. Ao buscar um lugar, o Tailfin pode consultar o Photon e, como alternativa, o Nominatim. Não informe dados privados nessas buscas.</p>
+      <p>As fontes são carregadas pelo Google Fonts. Se você reproduzir uma estação de rádio, o navegador se conectará ao provedor dela. <a href="https://github.com/felixpy/tailfin/blob/main/docs/third-party.md">Fontes e termos de terceiros</a>.</p>
+      <h2>Dados salvos no seu dispositivo</h2>
+      <p>O Tailfin salva fotos, preferências, lugares recentes e alguns dados da partida neste navegador. Esta hospedagem não os envia ao servidor. A confirmação de leitura desta política também fica apenas no armazenamento local do navegador e não é enviada ao servidor.</p>
+      <h2>Registros de conexão</h2>
+      <p>O servidor web não guarda registros de visitas nem endereços IP. O Tailscale Funnel e seu provedor de conexão podem processar temporariamente metadados técnicos, incluindo o IP, para encaminhar e proteger o tráfego. Esta hospedagem não controla por quanto tempo eles os mantêm. Os serviços externos recebem suas solicitações diretamente do navegador e seguem as próprias políticas.</p>
+      <h2>Cookies e armazenamento</h2>
+      <p>Esta hospedagem não instala cookies de publicidade nem de análise. O Tailfin usa o armazenamento local do navegador para as funções descritas acima; você pode gerenciá-lo nas configurações do navegador ou no menu de armazenamento do jogo.</p>
+      <h2>Sobre esta hospedagem</h2>
+      <p>O site é hospedado por Iraitz usando o Tailscale Funnel. Não é um site oficial do Tailfin e não oferece suporte ao projeto original.</p>
+      <footer><a href="/">Voltar ao jogo</a></footer>
+    </main>
+
+    <script>
+      const supported = new Set(['en', 'es', 'fr', 'de', 'pt']);
+      let language = 'en';
+      for (const tag of navigator.languages?.length ? navigator.languages : [navigator.language]) {
+        try {
+          const candidate = new Intl.Locale(tag).language;
+          if (supported.has(candidate)) {
+            language = candidate;
+            break;
+          }
+        } catch {
+          // Ignore malformed locale values from embedded browsers.
+        }
+      }
+      document.documentElement.lang = language === 'pt' ? 'pt-BR' : language;
+      for (const policy of document.querySelectorAll('[data-policy]')) {
+        policy.hidden = policy.dataset.policy !== language;
+      }
+      const titles = {
+        en: 'Privacy · Tailfin',
+        es: 'Privacidad · Tailfin',
+        fr: 'Confidentialité · Tailfin',
+        de: 'Datenschutz · Tailfin',
+        pt: 'Privacidade · Tailfin',
+      };
+      document.title = titles[language];
+    </script>
   </body>
 </html>

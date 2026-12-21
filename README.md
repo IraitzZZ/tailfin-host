@@ -24,6 +24,9 @@ itself and its assets remain in the [original Tailfin repository](https://github
 Tailfin's MIT license covers the project code. Assets, data, audio, fonts, trademarks, and external
 services may have separate terms; see the [upstream third-party notes](https://github.com/felixpy/tailfin/blob/main/docs/third-party.md).
 
+The privacy page follows the browser language when it is set to English, Spanish, French, German,
+or Brazilian Portuguese.
+
 ## Run the server template
 
 Build Tailfin first, then point the template at the generated `dist` folder:
