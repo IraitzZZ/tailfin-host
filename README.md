@@ -1,65 +1,36 @@
 <p align="center">
   <a href="https://tailfin.tailbd6ec4.ts.net/">
-    <img src="https://tailfin.tailbd6ec4.ts.net/tailfin-flight.jpg" alt="Avión de Tailfin sobre las nubes al atardecer" width="100%" />
+    <img src="https://tailfin.tailbd6ec4.ts.net/tailfin-flight.jpg" alt="A Tailfin airliner above the clouds at sunset" width="100%" />
   </a>
 </p>
 
-<h1 align="center">TAILFIN HOST</h1>
+# Tailfin Host
 
-<p align="center">
-  Un simulador de vuelo global, alojado de forma independiente para jugar desde el navegador.
-</p>
+I host [Tailfin](https://github.com/felixpy/tailfin) so people can try it in a browser:
+[tailfin.tailbd6ec4.ts.net](https://tailfin.tailbd6ec4.ts.net/).
 
-<p align="center">
-  <a href="https://tailfin.tailbd6ec4.ts.net/">✈️ Jugar ahora</a>
-  ·
-  <a href="https://github.com/felixpy/tailfin">Proyecto original</a>
-  ·
-  <a href="https://github.com/IraitzZZ">GitHub de Iraitz</a>
-</p>
+This is an unofficial hosting project by [IraitzZZ](https://github.com/IraitzZZ). It isn't part of
+the original project and isn't maintained by its author, Felix Yang.
 
----
+## What's here
 
-## ¿Qué es este repo?
+This repo holds the privacy page for my hosted site and a small Python server template. The game
+itself and its assets remain in the [original Tailfin repository](https://github.com/felixpy/tailfin).
 
-Este repositorio reúne los archivos específicos del alojamiento de Tailfin de
-[IraitzZZ](https://github.com/IraitzZZ): la política de privacidad publicada y una plantilla de
-servidor estático ligera.
+- [Privacy policy](hosting/privacy.html)
+- [Python server template](hosting/server.py)
+- [Tailfin's MIT license](hosting/TAILFIN-LICENSE.txt)
 
-**Es un alojamiento independiente, no una versión oficial de Tailfin ni un proyecto afiliado a su
-autor.** El simulador completo y sus recursos están en el [repositorio original de Felix Yang](https://github.com/felixpy/tailfin).
+Tailfin's MIT license covers the project code. Assets, data, audio, fonts, trademarks, and external
+services may have separate terms; see the [upstream third-party notes](https://github.com/felixpy/tailfin/blob/main/docs/third-party.md).
 
-## Enlaces
+## Run the server template
 
-| | |
-| --- | --- |
-| 🎮 **Juego** | [Abrir Tailfin en el navegador](https://tailfin.tailbd6ec4.ts.net/) |
-| 🛩️ **Proyecto original** | [felixpy/tailfin](https://github.com/felixpy/tailfin) |
-| 👤 **Alojamiento** | [IraitzZZ en GitHub](https://github.com/IraitzZZ) |
-| 🔒 **Privacidad** | [Leer la política](hosting/privacy.html) |
-| 📜 **Licencia** | [MIT del código original](hosting/TAILFIN-LICENSE.txt) |
-
-## Probar la plantilla local
-
-Necesitas Python 3 y una carpeta `dist` con el sitio estático. Desde la raíz de este repo:
+Build Tailfin first, then point the template at the generated `dist` folder:
 
 ```sh
-TAILFIN_SITE_DIR="/ruta/a/dist" python hosting/server.py
+TAILFIN_SITE_DIR="/path/to/dist" python hosting/server.py
 ```
 
-Después abre <http://127.0.0.1:8080>. El ejemplo solo escucha en localhost y aplica caché larga a
-los recursos con nombre versionado.
-
-## Privacidad y atribución
-
-La plantilla no escribe registros HTTP propios. La web y sus proveedores externos pueden tratar
-datos técnicos de conexión; la política explica qué se guarda en el navegador y qué solicitudes
-realiza el juego.
-
-El código de Tailfin se distribuye bajo MIT y conserva su aviso de copyright. Los modelos, fuentes,
-datos, audio, marcas y servicios externos pueden tener términos separados; revisa la
-[documentación de terceros del proyecto](https://github.com/felixpy/tailfin/blob/main/docs/third-party.md).
-
----
-
-<p align="center"><sub>Proyecto comunitario · Alojamiento web por Iraitz · Tailfin original por Felix Yang</sub></p>
+It serves the site on `127.0.0.1:8080` and sets long cache headers for versioned assets. A separate
+proxy or tunnel is needed to make it reachable from the internet.
